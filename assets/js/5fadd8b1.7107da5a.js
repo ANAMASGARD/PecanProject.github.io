@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkmy_website=globalThis.webpackChunkmy_website||[]).push([[3970],{2854(e){e.exports=JSON.parse('{"metadata":{"permalink":"/PecanProject.github.io/blog/page/2","page":2,"postsPerPage":10,"totalPages":2,"totalCount":18,"previousPage":"/PecanProject.github.io/blog","blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

@@ -1,0 +1,73 @@
+const ProjectAlumni = [
+  {
+    name: "Hamze Dokoohaki",
+    email: "hamzed@illinois.edu",
+    role: "",
+    profession: "Staff Scientist, Indigo Ag",
+    img: "/img/people/hamze_dokoohaki.png",
+  },
+  {
+    name: "Tony Gardella",
+    email: "",
+    role: "Former Project Manager",
+    profession: "Graduate Student, University of Michigan",
+    img: "/img/people/anthony_gardella.jpg",
+  },
+  {
+    name: "Tanishq Jain",
+    email: "tanishqjain010@gmail.com",
+    role: "GSoC'22 Contributor",
+    profession: "Software Engineer, Bosch",
+    img: "/img/people/tanishq_jain.jpg",
+  },
+  {
+    name: "Akhil Jha",
+    email: "Akhilkumarjha9@gmail.com",
+    role: "GSoC'21 Contributor",
+    profession: "Analyst, Axtria",
+    img: "/img/people/akhil_jha.jpg",
+  },
+  {
+    name: "Swarnalee Mazumder",
+    email: "mchenry@illinois.edu",
+    role: "GSoC'22 Contributor",
+    profession: "Research Scientist, Hamburg University of Applied Sciences",
+    img: "/img/people/swarnalee_mazumder.jpg",
+  },
+  {
+    name: "Ayush Prasad",
+    email: "ayush.prd@gmail.com",
+    role: "GSoC'21 Contributor",
+    profession: "Research Intern, Finnish Meteorological Institute",
+    img: "/img/people/ayush_prasad.jpg",
+  },
+  {
+    name: "Shashank Singh",
+    email: "shashanksingh819@gmail.com",
+    role: "GSoC'21 Contributor",
+    profession: "Software Engineer",
+    img: "/img/people/shashank_singh.jpg",
+  },
+  {
+    name: "Eshan Tripathi",
+    email: "eshan1285@gmail.com",
+    role: "GSoC'21 Contributor",
+    profession: "SWE, nference",
+    img: "/img/people/eshan_tripathi.jpg",
+  },
+  {
+    name: "Sagar Utekar",
+    email: "sagarutekar2366@gmail.com",
+    role: "GSoC'22 Contributor",
+    profession: "Software Engineer, VMware",
+    img: "/img/people/sagar_utekar.jpg",
+  },
+  {
+    name: "Rohan Sasne",
+    email: "rohansasne30@gmail.com",
+    role: "GSoC'23 Contributor",
+    profession: "Co-Founder and CEO, Dynalize Technologies",
+    img: "/img/people/rohan_sasne.webp",
+  },
+];
+export default ProjectAlumni;
